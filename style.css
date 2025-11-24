@@ -43,7 +43,6 @@
     var(--transition-timing-function, linear);
 }
 
-/* custom styling */
 .card {
   width: min(30rem, 100%);
 }
